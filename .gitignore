@@ -1,0 +1,3 @@
+.idea
+rental_admin/settings/base.py
+/db.sqlite3
